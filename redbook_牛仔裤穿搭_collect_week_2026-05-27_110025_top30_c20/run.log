@@ -1,0 +1,175 @@
+[2026-05-27 11:00:25] preflight whoami
+[2026-05-27 11:00:25] request whoami: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js whoami --json --cookie-string ***
+[2026-05-27 11:00:26] throttle sleep 10.4s
+[2026-05-27 11:00:37] request search page 1: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js search 牛仔裤穿搭 --sort collect --time week --page 1 --json --cookie-string ***
+[2026-05-27 11:00:38] search page 1 done, candidates=20/30
+[2026-05-27 11:00:38] throttle sleep 11.0s
+[2026-05-27 11:00:49] request search page 2: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js search 牛仔裤穿搭 --sort collect --time week --page 2 --json --cookie-string ***
+[2026-05-27 11:00:50] search page 2 done, candidates=36/30
+[2026-05-27 11:00:50] throttle sleep 10.9s
+[2026-05-27 11:01:01] request read 1/36 6a111ae30000000008000b2e: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a111ae30000000008000b2e?xsec_token=ABCLQxnSv-w9pBAURvqX6fEoGSW7iJunP8Ocb2hDLARlk%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:01:01] detail ok 1/30: 6a111ae30000000008000b2e
+[2026-05-27 11:01:01] throttle sleep 11.6s
+[2026-05-27 11:01:13] request read 2/36 69fdcc0d000000003503b09a: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/69fdcc0d000000003503b09a?xsec_token=ABzWPoejeYKKg5yjXw9tFB5SaMrJdpfLUyfSmX3VBBTGM%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:01:13] detail ok 2/30: 69fdcc0d000000003503b09a
+[2026-05-27 11:01:13] throttle sleep 11.6s
+[2026-05-27 11:01:25] request read 3/36 6a1028a4000000003601c988: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a1028a4000000003601c988?xsec_token=ABFpAVHmFnfrjjkC1nhhfSvDAjtHwzIebaGIWNhnUbgq0%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:01:25] detail ok 3/30: 6a1028a4000000003601c988
+[2026-05-27 11:01:25] throttle sleep 11.6s
+[2026-05-27 11:01:37] request read 4/36 6a153eb9000000003502253f: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a153eb9000000003502253f?xsec_token=ABjcGIEr12sjHi4zlBDOf8i7HA7Fvh-hSSPrc7nuMF0G0%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:01:37] detail ok 4/30: 6a153eb9000000003502253f
+[2026-05-27 11:01:37] throttle sleep 11.6s
+[2026-05-27 11:01:49] request read 5/36 6a0c177d00000000060221f1: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a0c177d00000000060221f1?xsec_token=ABHeqfH__r9dcMJm8y0fdWIu4aSnIH6Wwn4KGDjFSSnt4%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:01:49] detail ok 5/30: 6a0c177d00000000060221f1
+[2026-05-27 11:01:49] throttle sleep 11.6s
+[2026-05-27 11:02:01] request read 6/36 6a1268db0000000038034395: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a1268db0000000038034395?xsec_token=AB_XnBjFg31sMQOQx_KbqXXF7GP36m9hvcPDiq5OujUOE%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:02:01] detail ok 6/30: 6a1268db0000000038034395
+[2026-05-27 11:02:01] throttle sleep 11.6s
+[2026-05-27 11:02:13] request read 7/36 6a152bc60000000038037a21: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a152bc60000000038037a21?xsec_token=ABjcGIEr12sjHi4zlBDOf8i6Nx_nhp6vDVlcIul0qYHRE%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:02:13] detail ok 7/30: 6a152bc60000000038037a21
+[2026-05-27 11:02:13] throttle sleep 11.6s
+[2026-05-27 11:02:25] request read 8/36 6a142d8900000000060210df: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a142d8900000000060210df?xsec_token=AB61Lg9G6y1gSPurMSs0J3fa_zyZjuMokuM-dBxQ7FEJ0%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:02:25] detail ok 8/30: 6a142d8900000000060210df
+[2026-05-27 11:02:25] throttle sleep 11.6s
+[2026-05-27 11:02:37] request read 9/36 6a11b2300000000035029216: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a11b2300000000035029216?xsec_token=ABCLQxnSv-w9pBAURvqX6fElmcRwVUQdCcNtun5xkULtc%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:02:37] detail ok 9/30: 6a11b2300000000035029216
+[2026-05-27 11:02:37] throttle sleep 11.6s
+[2026-05-27 11:02:49] request read 10/36 6a15690e0000000007027ae9: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a15690e0000000007027ae9?xsec_token=ABjcGIEr12sjHi4zlBDOf8i06E2PmWQmakmBjih-Ln1ZY%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:02:49] detail ok 10/30: 6a15690e0000000007027ae9
+[2026-05-27 11:02:49] throttle sleep 11.6s
+[2026-05-27 11:03:01] request read 11/36 6a116fd900000000360193cf: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a116fd900000000360193cf?xsec_token=ABCLQxnSv-w9pBAURvqX6fEkb9yWJL_YjANOqvDAm0_0U%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:03:01] detail ok 11/30: 6a116fd900000000360193cf
+[2026-05-27 11:03:01] throttle sleep 11.6s
+[2026-05-27 11:03:13] request read 12/36 6a1196dc000000000803d5c9: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a1196dc000000000803d5c9?xsec_token=ABCLQxnSv-w9pBAURvqX6fEj6T97p1JIw5yw90ViFNZ2w%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:03:13] detail ok 12/30: 6a1196dc000000000803d5c9
+[2026-05-27 11:03:13] throttle sleep 11.6s
+[2026-05-27 11:03:25] request read 13/36 6a0ecd39000000000f03ac00: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a0ecd39000000000f03ac00?xsec_token=ABjfhvAfV0YJvrlJ_37PjxnRT90OKShCMnZnVRzEvad6k%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:03:25] detail ok 13/30: 6a0ecd39000000000f03ac00
+[2026-05-27 11:03:25] throttle sleep 11.6s
+[2026-05-27 11:03:37] request read 14/36 6a1040d1000000003601bd77: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a1040d1000000003601bd77?xsec_token=ABFpAVHmFnfrjjkC1nhhfSvNtqjZ8vTrHGAcujCvMwhWA%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:03:37] detail ok 14/30: 6a1040d1000000003601bd77
+[2026-05-27 11:03:37] throttle sleep 11.6s
+[2026-05-27 11:03:49] request read 15/36 6a0dc11300000000060205f7: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a0dc11300000000060205f7?xsec_token=AB_HxZZbgzCt4zRfo15NcKmWp50kF1_4chvVk5Zp5gApY%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:03:49] detail ok 15/30: 6a0dc11300000000060205f7
+[2026-05-27 11:03:49] throttle sleep 11.6s
+[2026-05-27 11:04:01] request read 16/36 6a11ce600000000008033390: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a11ce600000000008033390?xsec_token=ABCLQxnSv-w9pBAURvqX6fErOjKkJRetiVDNO7Vj49kD4%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:04:01] detail ok 16/30: 6a11ce600000000008033390
+[2026-05-27 11:04:01] throttle sleep 11.6s
+[2026-05-27 11:04:13] request read 17/36 6a0d86d4000000003501e30d: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a0d86d4000000003501e30d?xsec_token=AB_HxZZbgzCt4zRfo15NcKmXVGyxzt_R9amQsfdnpuRJE%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:04:13] detail ok 17/30: 6a0d86d4000000003501e30d
+[2026-05-27 11:04:13] throttle sleep 11.6s
+[2026-05-27 11:04:25] request read 18/36 6a1066ee0000000006033738: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a1066ee0000000006033738?xsec_token=ABFpAVHmFnfrjjkC1nhhfSvHOQpU_QRgNq2W4q-YiUa5I%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:04:25] detail ok 18/30: 6a1066ee0000000006033738
+[2026-05-27 11:04:25] throttle sleep 11.6s
+[2026-05-27 11:04:37] request read 19/36 6a0c9eaa000000000803c476: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a0c9eaa000000000803c476?xsec_token=ABHeqfH__r9dcMJm8y0fdWIi1y1RkgzYGFwWeGGXr8hAU%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:04:37] detail ok 19/30: 6a0c9eaa000000000803c476
+[2026-05-27 11:04:37] throttle sleep 11.6s
+[2026-05-27 11:04:49] request read 20/36 6a0f034e0000000036002b84: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a0f034e0000000036002b84?xsec_token=ABa_2B5GUuQYOBOCJK4nugpHitGLSJ9FRVzqodbYt6vXA%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:04:49] detail ok 20/30: 6a0f034e0000000036002b84
+[2026-05-27 11:04:49] throttle sleep 11.6s
+[2026-05-27 11:05:01] request read 21/36 6a1641c6000000003503a759: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a1641c6000000003503a759?xsec_token=ABXr4I3NrmSTWa-uv7iYSWcD1w8W3dkyiCNZQ42zUSqBQ%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:05:01] detail ok 21/30: 6a1641c6000000003503a759
+[2026-05-27 11:05:01] throttle sleep 11.6s
+[2026-05-27 11:05:13] request read 22/36 6a13fbe8000000000702baab: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a13fbe8000000000702baab?xsec_token=ABC2U_nOAxtgtXVB_VOYt3l3HPX2AYBxODxljpjXyTkK8%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:05:13] detail ok 22/30: 6a13fbe8000000000702baab
+[2026-05-27 11:05:13] throttle sleep 11.6s
+[2026-05-27 11:05:25] request read 23/36 6a10315c000000003501cb51: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a10315c000000003501cb51?xsec_token=ABFpAVHmFnfrjjkC1nhhfSvNukt1hJbfgIPtG49Gos9kQ%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:05:25] detail ok 23/30: 6a10315c000000003501cb51
+[2026-05-27 11:05:25] throttle sleep 11.6s
+[2026-05-27 11:05:37] request read 24/36 6a0f0d3d000000003502ff9b: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a0f0d3d000000003502ff9b?xsec_token=ABa_2B5GUuQYOBOCJK4nugpIJI_z6PAhKU6bCJJlaIA5A%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:05:37] detail ok 24/30: 6a0f0d3d000000003502ff9b
+[2026-05-27 11:05:37] throttle sleep 11.6s
+[2026-05-27 11:05:49] request read 25/36 6a1065380000000035020c82: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a1065380000000035020c82?xsec_token=ABFpAVHmFnfrjjkC1nhhfSvE8_TcE5I01vZS1ItoJTmks%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:05:49] detail ok 25/30: 6a1065380000000035020c82
+[2026-05-27 11:05:49] throttle sleep 11.6s
+[2026-05-27 11:06:01] request read 26/36 6a0dba080000000008025041: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a0dba080000000008025041?xsec_token=AB_HxZZbgzCt4zRfo15NcKmXLBUbdKYomsRJLE1ohg0iQ%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:06:01] detail ok 26/30: 6a0dba080000000008025041
+[2026-05-27 11:06:01] throttle sleep 11.6s
+[2026-05-27 11:06:13] request read 27/36 6a103c39000000003701d63a: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a103c39000000003701d63a?xsec_token=ABFpAVHmFnfrjjkC1nhhfSvI2JarPoxenni3khiRwl-C4%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:06:13] detail ok 27/30: 6a103c39000000003701d63a
+[2026-05-27 11:06:13] throttle sleep 11.6s
+[2026-05-27 11:06:25] request read 28/36 6a142c7e0000000007021bf4: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a142c7e0000000007021bf4?xsec_token=AB61Lg9G6y1gSPurMSs0J3fURkgS5N6WGtRRGNZVI6Axk%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:06:25] detail ok 28/30: 6a142c7e0000000007021bf4
+[2026-05-27 11:06:25] throttle sleep 11.5s
+[2026-05-27 11:06:37] request read 29/36 6a11b5710000000008024ca1: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a11b5710000000008024ca1?xsec_token=ABCLQxnSv-w9pBAURvqX6fEuZSbnqoWvJxawGS3fQVZI4%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:06:37] detail ok 29/30: 6a11b5710000000008024ca1
+[2026-05-27 11:06:37] throttle sleep 11.6s
+[2026-05-27 11:06:49] request read 30/36 6a119398000000003501cd74: node C:\Users\Administrator\AppData\Roaming\npm\node_modules\@lucasygu\redbook\dist\cli.js read https://www.xiaohongshu.com/explore/6a119398000000003501cd74?xsec_token=ABCLQxnSv-w9pBAURvqX6fEg26zKVk-yRpAcJQ-Xe1x84%3D&xsec_source=pc_search --json --cookie-string ***
+[2026-05-27 11:06:49] detail ok 30/30: 6a119398000000003501cd74
+[2026-05-27 11:06:49] start paginated first-level comments
+[2026-05-27T03:06:49.983667Z] start 1/30 6a111ae30000000008000b2e target=20
+[2026-05-27T03:06:50.440265Z] page 1 6a111ae30000000008000b2e batch=10 total=10 hasMore=True
+[2026-05-27T03:07:02.749400Z] page 2 6a111ae30000000008000b2e batch=10 total=20 hasMore=True
+[2026-05-27T03:07:14.753742Z] start 2/30 69fdcc0d000000003503b09a target=20
+[2026-05-27T03:07:15.066311Z] page 1 69fdcc0d000000003503b09a batch=2 total=2 hasMore=False
+[2026-05-27T03:07:27.069940Z] start 3/30 6a1028a4000000003601c988 target=20
+[2026-05-27T03:07:27.356460Z] page 1 6a1028a4000000003601c988 batch=6 total=6 hasMore=False
+[2026-05-27T03:07:39.360349Z] start 4/30 6a153eb9000000003502253f target=20
+[2026-05-27T03:07:39.651180Z] page 1 6a153eb9000000003502253f batch=5 total=5 hasMore=False
+[2026-05-27T03:07:51.655536Z] start 5/30 6a0c177d00000000060221f1 target=20
+[2026-05-27T03:07:51.962799Z] page 1 6a0c177d00000000060221f1 batch=4 total=4 hasMore=False
+[2026-05-27T03:08:03.967591Z] start 6/30 6a1268db0000000038034395 target=20
+[2026-05-27T03:08:04.215300Z] page 1 6a1268db0000000038034395 batch=0 total=0 hasMore=False
+[2026-05-27T03:08:16.220634Z] start 7/30 6a152bc60000000038037a21 target=20
+[2026-05-27T03:08:16.483128Z] page 1 6a152bc60000000038037a21 batch=1 total=1 hasMore=False
+[2026-05-27T03:08:28.487501Z] start 8/30 6a142d8900000000060210df target=20
+[2026-05-27T03:08:28.718597Z] page 1 6a142d8900000000060210df batch=0 total=0 hasMore=False
+[2026-05-27T03:08:40.723693Z] start 9/30 6a11b2300000000035029216 target=20
+[2026-05-27T03:08:41.042354Z] page 1 6a11b2300000000035029216 batch=4 total=4 hasMore=False
+[2026-05-27T03:08:53.047698Z] start 10/30 6a15690e0000000007027ae9 target=20
+[2026-05-27T03:08:53.270980Z] page 1 6a15690e0000000007027ae9 batch=0 total=0 hasMore=False
+[2026-05-27T03:09:05.276880Z] start 11/30 6a116fd900000000360193cf target=20
+[2026-05-27T03:09:05.522048Z] page 1 6a116fd900000000360193cf batch=0 total=0 hasMore=False
+[2026-05-27T03:09:17.527532Z] start 12/30 6a1196dc000000000803d5c9 target=20
+[2026-05-27T03:09:17.819500Z] page 1 6a1196dc000000000803d5c9 batch=2 total=2 hasMore=False
+[2026-05-27T03:09:29.825006Z] start 13/30 6a0ecd39000000000f03ac00 target=20
+[2026-05-27T03:09:30.092671Z] page 1 6a0ecd39000000000f03ac00 batch=0 total=0 hasMore=False
+[2026-05-27T03:09:42.097804Z] start 14/30 6a1040d1000000003601bd77 target=20
+[2026-05-27T03:09:42.370937Z] page 1 6a1040d1000000003601bd77 batch=10 total=10 hasMore=True
+[2026-05-27T03:09:54.671099Z] page 2 6a1040d1000000003601bd77 batch=10 total=20 hasMore=False
+[2026-05-27T03:10:06.677591Z] start 15/30 6a0dc11300000000060205f7 target=20
+[2026-05-27T03:10:06.982258Z] page 1 6a0dc11300000000060205f7 batch=10 total=10 hasMore=True
+[2026-05-27T03:10:19.272484Z] page 2 6a0dc11300000000060205f7 batch=10 total=20 hasMore=True
+[2026-05-27T03:10:31.281142Z] start 16/30 6a11ce600000000008033390 target=20
+[2026-05-27T03:10:31.651225Z] page 1 6a11ce600000000008033390 batch=10 total=10 hasMore=True
+[2026-05-27T03:10:43.960569Z] page 2 6a11ce600000000008033390 batch=10 total=20 hasMore=True
+[2026-05-27T03:10:55.969195Z] start 17/30 6a0d86d4000000003501e30d target=20
+[2026-05-27T03:10:56.229773Z] page 1 6a0d86d4000000003501e30d batch=10 total=10 hasMore=True
+[2026-05-27T03:11:08.488589Z] page 2 6a0d86d4000000003501e30d batch=10 total=20 hasMore=True
+[2026-05-27T03:11:20.498125Z] start 18/30 6a1066ee0000000006033738 target=20
+[2026-05-27T03:11:20.838754Z] page 1 6a1066ee0000000006033738 batch=2 total=2 hasMore=False
+[2026-05-27T03:11:32.851155Z] start 19/30 6a0c9eaa000000000803c476 target=20
+[2026-05-27T03:11:33.160957Z] page 1 6a0c9eaa000000000803c476 batch=7 total=7 hasMore=False
+[2026-05-27T03:11:45.171021Z] start 20/30 6a0f034e0000000036002b84 target=20
+[2026-05-27T03:11:45.515594Z] page 1 6a0f034e0000000036002b84 batch=10 total=10 hasMore=True
+[2026-05-27T03:11:57.837454Z] page 2 6a0f034e0000000036002b84 batch=10 total=20 hasMore=True
+[2026-05-27T03:12:09.851274Z] start 21/30 6a1641c6000000003503a759 target=20
+[2026-05-27T03:12:10.129548Z] page 1 6a1641c6000000003503a759 batch=3 total=3 hasMore=False
+[2026-05-27T03:12:22.141400Z] start 22/30 6a13fbe8000000000702baab target=20
+[2026-05-27T03:12:22.398181Z] page 1 6a13fbe8000000000702baab batch=1 total=1 hasMore=False
+[2026-05-27T03:12:34.410303Z] start 23/30 6a10315c000000003501cb51 target=20
+[2026-05-27T03:12:34.722095Z] page 1 6a10315c000000003501cb51 batch=10 total=10 hasMore=True
+[2026-05-27T03:12:46.993956Z] page 2 6a10315c000000003501cb51 batch=10 total=20 hasMore=True
+[2026-05-27T03:12:59.008998Z] start 24/30 6a0f0d3d000000003502ff9b target=20
+[2026-05-27T03:12:59.263830Z] page 1 6a0f0d3d000000003502ff9b batch=0 total=0 hasMore=False
+[2026-05-27T03:13:11.277831Z] start 25/30 6a1065380000000035020c82 target=20
+[2026-05-27T03:13:11.594346Z] page 1 6a1065380000000035020c82 batch=10 total=10 hasMore=True
+[2026-05-27T03:13:23.926098Z] page 2 6a1065380000000035020c82 batch=10 total=20 hasMore=True
+[2026-05-27T03:13:35.940888Z] start 26/30 6a0dba080000000008025041 target=20
+[2026-05-27T03:13:36.221042Z] page 1 6a0dba080000000008025041 batch=10 total=10 hasMore=True
+[2026-05-27T03:13:48.501644Z] page 2 6a0dba080000000008025041 batch=10 total=20 hasMore=True
+[2026-05-27T03:14:00.516184Z] start 27/30 6a103c39000000003701d63a target=20
+[2026-05-27T03:14:00.939918Z] page 1 6a103c39000000003701d63a batch=10 total=10 hasMore=True
+[2026-05-27T03:14:13.193945Z] page 2 6a103c39000000003701d63a batch=0 total=10 hasMore=False
+[2026-05-27T03:14:25.209346Z] start 28/30 6a142c7e0000000007021bf4 target=20
+[2026-05-27T03:14:25.490430Z] page 1 6a142c7e0000000007021bf4 batch=10 total=10 hasMore=True
+[2026-05-27T03:14:37.795854Z] page 2 6a142c7e0000000007021bf4 batch=10 total=20 hasMore=True
+[2026-05-27T03:14:49.812342Z] start 29/30 6a11b5710000000008024ca1 target=20
+[2026-05-27T03:14:50.088651Z] page 1 6a11b5710000000008024ca1 batch=10 total=10 hasMore=True
+[2026-05-27T03:15:02.355741Z] page 2 6a11b5710000000008024ca1 batch=10 total=20 hasMore=True
+[2026-05-27T03:15:14.376076Z] start 30/30 6a119398000000003501cd74 target=20
+[2026-05-27T03:15:14.650034Z] page 1 6a119398000000003501cd74 batch=10 total=10 hasMore=True
+[2026-05-27T03:15:26.948960Z] page 2 6a119398000000003501cd74 batch=10 total=20 hasMore=True
+[2026-05-27T03:15:26.984686Z] done
+[2026-05-27 11:06:49] run comments: C:\Program Files\Python312\python.exe fetch_redbook_comments_limited.py --input C:\Users\Administrator\Documents\xhs\redbook_牛仔裤穿搭_collect_week_2026-05-27_110025_top30_c20\04_normalized.json --output C:\Users\Administrator\Documents\xhs\redbook_牛仔裤穿搭_collect_week_2026-05-27_110025_top30_c20\03_comments_paginated_raw.json --limit 20 --page-delay-ms 12000 --note-delay-ms 12000 --max-pages 4
+[2026-05-27 11:15:28] done: C:\Users\Administrator\Documents\xhs\redbook_牛仔裤穿搭_collect_week_2026-05-27_110025_top30_c20
